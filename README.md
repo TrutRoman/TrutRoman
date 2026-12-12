@@ -59,9 +59,9 @@ I build backend and full-stack systems — from a Spring Boot rental platform to
 ## 📫 Contact
 
 [![Telegram](https://img.shields.io/badge/Telegram-%40romtritan-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/romtritan)
+[![Email](https://img.shields.io/badge/Email-romantrut2016%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:romantrut2016@gmail.com)
 
 <!-- Add more links here, e.g.:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
 -->
 Open to internships and junior roles in backend or full-stack development — feel free to reach out.
