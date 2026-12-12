@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Roman Trut 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineering+Student+%40+TNTU;Backend+%C2%B7+Full-Stack+%C2%B7+GameDev;Java+%7C+TypeScript+%7C+C%23+%7C+Python&font=Fira+Code&size=22&center=true&vCenter=true&width=620&height=50&pause=1000&color=36BCF7" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineering+Student+%40+TNTU;SOC+Analyst+%C2%B7+Cybersecurity;Backend+%C2%B7+Full-Stack+%C2%B7+GameDev;Java+%7C+TypeScript+%7C+C%23+%7C+Python&font=Fira+Code&size=22&center=true&vCenter=true&width=620&height=50&pause=1000&color=36BCF7" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -17,6 +17,7 @@
 I'm a 3rd-year Software Engineering student at **Ternopil Ivan Puluj National Technical University**.
 I build backend and full-stack systems — from a Spring Boot rental platform to a microservice freight dispatcher on NestJS and RabbitMQ — and I got into programming through game development in Unity.
 
+- 💼 **Working:** SOC Analyst in cybersecurity
 - 🔭 **Building:** backend and full-stack apps with **Java / Spring Boot** and **TypeScript / NestJS**
 - 🌱 **Learning:** microservice architecture, message brokers and RAG systems with LLMs
 - 🏛️ **Beyond code:** First Deputy Head of the TNTU Student Council, member of the University Academic Council, volunteer
