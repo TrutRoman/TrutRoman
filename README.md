@@ -18,7 +18,7 @@ I'm a 3rd-year Software Engineering student at **Ternopil Ivan Puluj National Te
 I build backend and full-stack systems — from a Spring Boot rental platform to a microservice freight dispatcher on NestJS and RabbitMQ — and I got into programming through game development in Unity.
 
 - 💼 **Working:** SOC Analyst in cybersecurity
-- 🔭 **Building:** backend and full-stack apps with **Java / Spring Boot** and **TypeScript / NestJS**
+- 🔭 **Building:** backend and full-stack apps with **Java / Spring Boot**, **TypeScript / NestJS** and **React**
 - 🌱 **Learning:** microservice architecture, message brokers and RAG systems with LLMs
 - 🏛️ **Beyond code:** First Deputy Head of the TNTU Student Council, member of the University Academic Council, volunteer
 - 🌍 **Languages:** Ukrainian (native), English (B2+)
