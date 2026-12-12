@@ -57,7 +57,9 @@ I build backend and full-stack systems — from a Spring Boot rental platform to
 
 ## 📫 Contact
 
-<!-- Add your links here, e.g.:
+[![Telegram](https://img.shields.io/badge/Telegram-%40romtritan-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/romtritan)
+
+<!-- Add more links here, e.g.:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
 -->
